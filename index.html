@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Hogwarts — The Lost Spells | 2D Pixel-Art Magical Action RPG</title>
+  <meta name="description" content="Explore Hogwarts, master 14 authentic spells, duel dark wizards, and conquer enchanted worlds in pure 2D pixel art.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+  <!-- Master Fullscreen Pixel-Art Viewport -->
+  <div id="game-viewport">
+    <canvas id="game-canvas"></canvas>
+  </div>
+
+  <!-- Audio Synthesizer -->
+  <script src="js/audio.js"></script>
+
+  <!-- Data Systems -->
+  <script src="js/data/characters.js"></script>
+  <script src="js/data/wands.js"></script>
+  <script src="js/data/spells.js"></script>
+  <script src="js/data/enemies.js"></script>
+  <script src="js/data/worlds.js"></script>
+
+  <!-- High-Definition Asset Manager -->
+  <script src="js/systems/assets.js"></script>
+
+  <!-- Core Pixel Engine (Virtual Resolution, Scaler, Pixel Font & 9-Slice UI) -->
+  <script src="js/pixel_engine.js"></script>
+
+  <!-- Procedural Pixel-Art Sprite Engine -->
+  <script src="js/sprites.js"></script>
+
+  <!-- Core Systems -->
+  <script src="js/systems/save.js"></script>
+  <script src="js/systems/particles.js"></script>
+  <script src="js/systems/lighting.js"></script>
+  <script src="js/systems/combat.js"></script>
+  <script src="js/systems/touch_controls.js"></script>
+
+  <!-- Entities & World -->
+  <script src="js/entities/item.js"></script>
+  <script src="js/entities/player.js"></script>
+  <script src="js/entities/enemy.js"></script>
+  <script src="js/world/level.js"></script>
+
+  <!-- In-Canvas Pixel UI & Menus -->
+  <script src="js/ui/loading_screen.js"></script>
+  <script src="js/ui/hud.js"></script>
+  <script src="js/ui/canvas_menus.js"></script>
+  <script src="js/ui/canvas_spellbook.js"></script>
+
+  <!-- Master Game Engine -->
+  <script src="js/game.js"></script>
+</body>
+</html>
